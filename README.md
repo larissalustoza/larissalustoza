@@ -10,10 +10,6 @@ Gosto de transformar dados em informação útil: organizar, consultar e visuali
 - Ciência de dados
 - Bancos de dados
 
-## 🚀 Objetivo
-
-Conseguir um estágio na área de banco de dados e dados.
-
 ## 🛠️ Tecnologias
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
