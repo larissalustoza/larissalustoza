@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá, eu sou a Larissa Lustoza 👋
 
-<!--
-**larissalustoza/larissalustoza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Ciência da Computação** na **Universidade Positivo**, em Curitiba (PR).
 
-Here are some ideas to get you started:
+Gosto de transformar dados em informação útil: organizar, consultar e visualizar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Interesses
+
+- Análise de dados
+- Ciência de dados
+- Bancos de dados
+
+## 🚀 Objetivo
+
+Conseguir um estágio na área de banco de dados e dados.
+
+## 🛠️ Tecnologias
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Data Studio](https://img.shields.io/badge/Data_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+
+## 🌎 Idiomas
+
+- Português: nativo
+- Inglês: básico
