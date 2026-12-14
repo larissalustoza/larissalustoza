@@ -1,4 +1,4 @@
-# Olá, eu sou a Larissa Lustoza 👋
+# Oi! eu sou a Larissa!
 
 Estudante de **Ciência da Computação** na **Universidade Positivo**, em Curitiba (PR).
 
